@@ -1,0 +1,1 @@
+const karyawan = "Hani"
